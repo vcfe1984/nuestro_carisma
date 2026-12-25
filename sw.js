@@ -1,6 +1,6 @@
 /* Service worker — Nuestro Carisma. VERSION lines are stamped by tools/build.py */
-const DATA = '1136bf9b94';
-const SHELL = '62429c2d3a';
+const DATA = '96fc6b36a4';
+const SHELL = '71a9e75184';
 const SHELL_CACHE = 'nc-shell-' + SHELL;
 const DATA_CACHE = 'nc-data-' + DATA;
 const IMG_CACHE = 'nc-img';
